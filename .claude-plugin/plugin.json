@@ -1,6 +1,6 @@
 {
     "name": "decisions-guard",
-    "version": "0.3.0",
+    "version": "0.4.0",
     "description": "Deterministic Bash and file guards (rm -rf, dangerous commands, secrets, agent config, generated files) plus a decision-model risk judge on Vercel AI Gateway",
     "author": { "name": "Jesse Armand" },
     "repository": "https://github.com/jessearmand/claude-decisions-mod",
@@ -16,8 +16,8 @@
         "jevModel": {
             "type": "string",
             "title": "Decision model",
-            "description": "Gateway decision model id, e.g. perplexity/pplx-decider-v1.2, typesafe-ai/jev or openai/gpt-6-luna-decisions (HOOK_JEV_MODEL overrides).",
-            "default": "perplexity/pplx-decider-v1.2"
+            "description": "Gateway decision model id, e.g. perplexity/pplx-decider-v1.3, typesafe-ai/jev or openai/gpt-6-luna-decisions (HOOK_JEV_MODEL overrides).",
+            "default": "perplexity/pplx-decider-v1.3"
         },
         "jevApiKey": {
             "type": "string",
