@@ -5,5 +5,8 @@
         "primary": {
             "type": "git-refs"
         }
+    },
+    "strategy_options": {
+        "checkpoint_push_remote": "entire-private"
     }
 }
